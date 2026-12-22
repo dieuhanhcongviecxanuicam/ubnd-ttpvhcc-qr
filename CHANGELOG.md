@@ -2,6 +2,14 @@
 
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/).
 
+## [1.23.0] - 2026-12-22
+
+### Thay đổi
+
+- **Đổi giấy phép từ MIT sang bảo lưu mọi quyền**; chủ sở hữu bản quyền là
+  Nguyễn Trang Tình Sử (TsuMIND). Các phiên bản đã công bố kèm MIT trước đó vẫn
+  theo MIT đối với bản sao đã nhận.
+
 ## [1.22.1] - 2026-12-22
 
 ### Bảo mật
