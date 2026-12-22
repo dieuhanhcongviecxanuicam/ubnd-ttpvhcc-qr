@@ -2,6 +2,17 @@
 
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/).
 
+## [1.22.1] - 2026-12-22
+
+### Bảo mật
+
+- Vá lỗ hổng phụ thuộc npm: `cross-spawn` 7.1.2 (nghiêm trọng, chèn lệnh trên
+  Windows), `zod` 4.6.7 (cao, cạn bộ nhớ), `minimatch` và `semver` (ReDoS).
+  `npm audit` về 0.
+- CI bỏ qua có ghi lý do **CVE-2026-137940** của Pillow: chưa có bản vá (13.0.0
+  là bản mới nhất), lỗi chỉ nằm ở `ImageMath` mà kho này không dùng. Lỗ hổng
+  Python khác vẫn chặn như cũ. Có bản vá thì nâng và gỡ ngoại lệ.
+
 ## [1.22.0] - 2026-09-17
 
 ### Tài liệu
