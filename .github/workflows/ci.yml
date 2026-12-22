@@ -113,10 +113,17 @@ jobs:
 
       # Pillow là thư viện xử lý ảnh, nhóm có lịch sử lỗ hổng đáng kể - cần rà
       # cùng với các phụ thuộc Python khác của pipeline dữ liệu.
+      #
+      # Ngoại lệ CVE-2026-137940 (rà 22/12/2026): phép chia/lấy dư của ImageMath
+      # làm sập tiến trình khi gặp INT32_MIN / -1. Ảnh hưởng tới 13.0.0 là bản mới
+      # nhất, CHƯA có bản vá. Kho này không import ImageMath, và Pillow chỉ mở ảnh
+      # do chính pipeline sinh ra, không nhận ảnh từ người dùng. Có bản Pillow đã
+      # vá thì nâng và XOÁ cờ --ignore-vuln.
       - name: Rà lỗ hổng phụ thuộc Python
         run: |
           pip install pip-audit
-          pip-audit -r scripts/requirements.txt -r scripts/requirements-dev.txt
+          pip-audit -r scripts/requirements.txt -r scripts/requirements-dev.txt \
+            --ignore-vuln CVE-2026-137940
 
       # Chặn tình huống nguy hiểm nhất: mã QR đã in nhưng trỏ tới trang không tồn tại.
       - name: Giải mã ngược toàn bộ mã QR và đối chiếu URL
