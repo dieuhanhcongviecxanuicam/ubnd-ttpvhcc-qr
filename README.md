@@ -313,5 +313,6 @@ thủ tục hành chính là thông tin công khai.
 
 ## 12. Giấy phép
 
-[MIT](LICENSE) - mã nguồn. Dữ liệu thủ tục hành chính thuộc về cơ quan nhà nước có
+Phần mềm độc quyền. Copyright (c) 2026 Nguyễn Trang Tình Sử (TsuMIND). Bảo lưu mọi quyền -
+xem [`LICENSE`](LICENSE). Dữ liệu thủ tục hành chính thuộc về cơ quan nhà nước có
 thẩm quyền công bố.
