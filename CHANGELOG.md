@@ -2,6 +2,13 @@
 
 Định dạng theo [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/).
 
+## [1.23.1] - 2026-12-23
+
+### Thay đổi
+
+- **Chủ sở hữu bản quyền là UBND xã Núi Cấm**, thay cho tên cá nhân ghi ở 1.23.0
+  (`LICENSE`, `README.md`, `package.json`). Điều kiện bảo lưu mọi quyền giữ nguyên.
+
 ## [1.23.0] - 2026-12-22
 
 ### Thay đổi
